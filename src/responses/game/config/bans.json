@@ -23,11 +23,16 @@
 			"Dranakis Threshold",
 			"Dranakis Threshold, Portal to the Past",
 			"Dror'niq",
+			"Dry Touch",
 			"Ebena'bakku",
 			"Elemental Elegy",
 			"Em'swa",
+			"Eroding Blast",
+			"Extinguishing Fountain",
 			"Girgeth Tar",
 			"Hune Paltanin",
+			"Kileron, Warbeast of the Dust Storm",
+			"Ice Disks",
 			"Ice Sheet",
 			"Inner Flood",
 			"Illusionary Lake",
@@ -61,15 +66,13 @@
 			"Talisman of the Mandiblor",
 			"Ulmar, Perithon Racer",
 			"Unheard Melody",
+			"Vacuum Hemisphere",
 			"Vial of Liquid Thought",
 			"Whirling Wail",
 			"Xelfe",
 			"Zamool, Lord Van Bloot's Enforcer"
 		],
 		"unique": [
-			"Dry Touch",
-			"Eroding Blast",
-			"Extinguishing Fountain",
 			"Grantkae, Mipedian General",
 			"Hornsabre",
 			"Interlude of Interruption",
@@ -79,7 +82,6 @@
 			"Rhyme of the Reckless",
 			"Tangath Toborn, OverWorld General",
 			"Unbalancing Battlesong",
-			"Vacuum Hemisphere",
 			"Warbeast Power Leash"
 		],
 		"loyal": [
@@ -93,7 +95,8 @@
 			"Ikkatosh, Guardian of Nature",
 			"Iparu, Metallic Ally",
 			"Nivenna",
-			"Scepter of the Infernal Parasite"
+			"Scepter of the Infernal Parasite",
+			"Ustabe"
 		],
 		"legendary": [
 			"Algal Wings of Attraction",
@@ -137,6 +140,7 @@
 			"Mindful Finish",
 			"Psi-mageddon",
 			"Ultimate Warstance",
+			"Akkalbi",
 			"Blazvatan, The Epic Warbeast",
 			"Emna'ool",
 			"Erak'tabb",
@@ -144,6 +148,7 @@
 			"Fal'makin, AZAIA Inquisitor",
 			"Gal'drad",
 			"Headmaster Ankhyja",
+			"Heptadd",
 			"Ihun'kalin",
 			"Ihun'kalin, Psionic Master",
 			"Jus'hebban",
@@ -350,7 +355,7 @@
 			"The added chip damage proved decisive in matchups. Combined with Garv, OverWorld decks felt too strong."
 		],
 		"Ice Disks": [
-			"Decks have been this and Whirling Wail to limit opponent's ability to interact. By limiting this attack, decks should have more opportunity to utalize their resoures"
+			"Decks use this to limit opponent's ability to interact similar to Whirling Wail. By banning this attack, decks should have more opportunity to utalize their resoures."
 		],
 		"Ice Sheet": [
 			"Fluidmorph has a strategy to stall to build up counters to create a one shot off of Ice Sheet."
@@ -380,6 +385,9 @@
 		"Jorre, Mipedian Lieutenant": [
 			"Having both Jorre and Algal at legendary will stop the original reason algal got banned (jumping into the backrow and forcing their supports to fight)."
 		],
+		"Kileron, Warbeast of the Dust Storm": [
+			"Kileron mere existance hard counters decks that use the graveyard. With Blazvatan at 2, Kileron isn't necessary as a secondary fighter in the earth/air warbeast deck. He may return if Blazvatan is set back to unique."
+		],
 		"Kopond, High Muge of the Hearth": [
 			"Burn has historically performed well in both queue and competitive formats. While burn is necessary to prevent certain decks from running rampant, removing the extra 20–50 burn damage from UnderWorld should tone it down appropriately."
 		],
@@ -400,7 +408,7 @@
 			"Mixed burn decks continued to dominate the meta. The incremental damage available at any time reduces the risk of dying when a creature is too low in health and cannot respond to many additional instances of burn chained on the burst."
 		],
 		"Lore, Ancestral Caller": [
-			"Decks that rely on discard interaction, (Danian compost, Mipedian Glost, OverWorld Strain of the Tide, M'arrillian Psi-mageddon, etc.) instantly lose their combo against Lore. Unlike other cards that remvoe Creatures from the discard, Lore's ability to gain Mugic counters furthers the disparity in matchups. And unlike Kileron, Lore's ability only applies to the opponent. Additionaly, since Lore has an activated ability on which to spend these counters, has the energy and disciplines of a fighter, and has subtype Muge, the combination of factors pushes him into the overbearing territory and makes Danian burn too powerful.",
+			"Decks that rely on discard interaction, (Danian compost, Mipedian Glost, OverWorld Strain of the Tide, M'arrillian Psi-mageddon, etc.) instantly lose their combo against Lore. Unlike other cards that remvoe Creatures from the discard, Lore's ability to gain Mugic counters furthers the disparity in matchups. Additionaly, since Lore has an activated ability on which to spend these counters, has the energy and disciplines of a fighter, and has subtype Muge, the combination of factors pushes him into the overbearing territory and makes Danian burn too powerful.",
 			"He was arrested for grave robbery."
 		],
 		"Lore, High Muge of the Hive": [
